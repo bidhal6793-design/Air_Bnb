@@ -162,7 +162,3 @@ Please make sure to update tests as appropriate.
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 👤 Author
-
-**Hemant Saini**  
-- GitHub: [hemantsaini30](https://github.com/hemantsaini30) 
